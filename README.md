@@ -4,7 +4,7 @@
 
 | | Qué hace | |
 |---|---|---|
-| **[Tolva](https://github.com/vewachholtz-ops/simulacion-carguio-minero)**<br><sub>Simulación de carguío minero</sub> | Simulación de camiones, palas, colas y fallas. Compara producción y costo por tonelada entre distintas flotas. | [Abrir](https://vewachholtz-ops.github.io/simulacion-carguio-minero/) |
+| **[Tolva](https://github.com/vewachholtz-ops/simulacion-carguio-minero)**<br><sub>Gemelo 3D de una mina de cobre</sub> | Escondida en 3D, del rajo al barco: 85 equipos para ver de cerca, con su proceso, su mantención y sus costos. Incluye un simulador que calcula cuántos camiones convienen. Terreno real, cifras DEMO. | [Abrir](https://vewachholtz-ops.github.io/simulacion-carguio-minero/) |
 | **[Mostrador](https://github.com/vewachholtz-ops/analisis-ventas-sql)**<br><sub>Logística y caso de negocio</sub> | Dónde conviene un segundo centro de distribución, sobre un Chile en 3D. Compara 512 redes y termina en una recomendación, con SQL, modelo financiero y Excel. Empresa DEMO. | [Abrir](https://vewachholtz-ops.github.io/analisis-ventas-sql/) |
 | **[Tesela](https://github.com/vewachholtz-ops/rag-documentos-local)**<br><sub>Cuadernos para documentos</sub> | Consulta de documentos con citas a las fuentes, conversaciones y notas. Búsqueda sin IA, modelos locales o conexión a una API. | [Abrir](https://vewachholtz-ops.github.io/rag-documentos-local/app/)<br>[Instalar](https://github.com/vewachholtz-ops/rag-documentos-local#instalar) |
 
