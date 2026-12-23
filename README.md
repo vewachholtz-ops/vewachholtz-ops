@@ -2,6 +2,14 @@
 
 ### Proyectos
 
+<a href="https://vewachholtz-ops.github.io/simulacion-carguio-minero/">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/tolva.webp">
+    <source type="image/avif" srcset="assets/tolva.avif">
+    <img alt="Tolva por dentro: la cámara baja desde el satélite hasta una pala en el fondo del rajo Escondida y termina en Puerto Coloso, junto al barco que se carga" src="assets/tolva.webp" width="100%">
+  </picture>
+</a>
+
 | | Qué hace | |
 |---|---|---|
 | **[Tolva](https://github.com/vewachholtz-ops/simulacion-carguio-minero)**<br><sub>Gemelo 3D de una mina de cobre</sub> | Escondida en 3D, del rajo al barco: 85 equipos para ver de cerca, con su proceso, su mantención y sus costos. Incluye un simulador que calcula cuántos camiones convienen. Terreno real, cifras DEMO. | [Abrir](https://vewachholtz-ops.github.io/simulacion-carguio-minero/) |
