@@ -3,15 +3,15 @@
 ### Proyectos
 
 <p align="center">
-  <a href="https://vewachholtz-ops.github.io/simulacion-carguio-minero/"><picture>
+  <a href="https://github.com/vewachholtz-ops/simulacion-carguio-minero"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/tolva-mini.webp">
     <source type="image/avif" srcset="assets/tolva-mini.avif">
     <img alt="Tolva: la cámara baja desde el satélite hasta una pala en el fondo de la mina Escondida" title="Contiene datos modificados de Copernicus Sentinel 2026. Relieve: Copernicus." src="assets/tolva-mini.webp" width="32.4%"></picture></a>
-  <a href="https://vewachholtz-ops.github.io/analisis-ventas-sql/"><picture>
+  <a href="https://github.com/vewachholtz-ops/analisis-ventas-sql"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/mostrador-mini.webp">
     <source type="image/avif" srcset="assets/mostrador-mini.avif">
     <img alt="Mostrador: Chile de noche en 3D; se abre un segundo centro de distribución en Concepción y la cámara baja hasta sus camiones" title="Imágenes y relieve: NASA y NOAA." src="assets/mostrador-mini.webp" width="32.4%"></picture></a>
-  <a href="https://vewachholtz-ops.github.io/rag-documentos-local/app/"><picture>
+  <a href="https://github.com/vewachholtz-ops/rag-documentos-local"><picture>
     <source media="(prefers-reduced-motion: reduce)" srcset="assets/tesela-mini.webp">
     <source type="image/avif" srcset="assets/tesela-mini.avif">
     <img alt="Tesela: se escribe una pregunta, llega la respuesta con su cita y la cita abre la página del documento" src="assets/tesela-mini.webp" width="32.4%"></picture></a>
